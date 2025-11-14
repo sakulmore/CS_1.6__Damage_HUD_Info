@@ -10,7 +10,7 @@ The plugin displays on the player's HUD how much HP they dealt to another player
 - Module `cstrike_amxx_i386.so`
 
 # Showcases
-https://youtu.be/tjFB44Qvx3I
+https://youtu.be/I-2Sq9piP00
 
 # Support
 If you having any issues please feel free to write your issue to the issue section :) .
